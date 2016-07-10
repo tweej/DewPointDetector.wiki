@@ -8,6 +8,6 @@ The program uses the [Weather Underground API](https://www.wunderground.com/weat
 
 In the future, I may experiment with other methods for determining what makes a forecast nice. For example, a dew point of 65 degrees with a temperature of 75 degrees would be very comfortable. However I wanted to start with something simple for the rest of this summer.
 
-The program is set to run every day at noon via a cron job on my Beagle Bone Black:
+The program is set to run every day at noon via a linux cron job on my Beagle Bone Black:
 
 0 12 * * * /home/ubuntu/DewPointDetector/build/dewpointdetector /home/ubuntu/DewPointDetector/config.xml
